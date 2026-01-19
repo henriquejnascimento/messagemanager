@@ -1,0 +1,62 @@
+{
+	"info": {
+		"_postman_id": "f6622d3c-710d-477c-9818-9245bdb91fb7",
+		"name": "message-manager",
+		"schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json",
+		"_exporter_id": "2550105"
+	},
+	"item": [
+		{
+			"name": "Kafka",
+			"item": [
+				{
+					"name": "Kafka - Send message",
+					"request": {
+						"method": "POST",
+						"header": [],
+						"body": {
+							"mode": "raw",
+							"raw": "{\n\t\"topic\": \"topic-test\",\n\t\"message\": \"message-test-1\"\n}",
+							"options": {
+								"raw": {
+									"language": "json"
+								}
+							}
+						},
+						"url": {
+							"raw": "localhost:8081/kafka/send",
+							"host": [
+								"localhost"
+							],
+							"port": "8081",
+							"path": [
+								"kafka",
+								"send"
+							]
+						}
+					},
+					"response": []
+				}
+			]
+		},
+		{
+			"name": "Actuator health",
+			"request": {
+				"method": "GET",
+				"header": [],
+				"url": {
+					"raw": "localhost:8081/actuator/health",
+					"host": [
+						"localhost"
+					],
+					"port": "8081",
+					"path": [
+						"actuator",
+						"health"
+					]
+				}
+			},
+			"response": []
+		}
+	]
+}
